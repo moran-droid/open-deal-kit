@@ -1,0 +1,129 @@
+{
+  "name": "Sample HVAC Co",
+  "currency": "USD",
+  "price": 1450000,
+  "priceSource": "asking",
+  "sde": 453000,
+  "sdeSource": "adjusted",
+  "multiple": 3.2,
+  "financing": {
+    "loan": {
+      "principal": 1160000,
+      "annualRate": 0.11,
+      "years": 10,
+      "monthlyPayment": 15979,
+      "annualPayment": 191748
+    },
+    "sellerNote": {
+      "principal": 145000,
+      "annualRate": 0.05,
+      "years": 2,
+      "monthlyPayment": 6361.35,
+      "annualPayment": 76336.2
+    },
+    "buyerEquity": 145000,
+    "cashToClose": 225000,
+    "annualDebtService": 268084.2
+  },
+  "dscr": 1.69,
+  "cashFlowAfterDebt": 184915.8,
+  "verdict": "go",
+  "goThreshold": 1.5,
+  "addBacks": {
+    "baseEarnings": 300000,
+    "defensibleTotal": 153000,
+    "adjustedSde": 453000,
+    "statedSde": 480000,
+    "disagreesWithStated": true,
+    "band": {
+      "conservative": 1.52,
+      "base": 1.69,
+      "optimistic": 1.86,
+      "verdict": "go",
+      "sensitiveToAddBacks": false
+    }
+  },
+  "maxPriceAtThreshold": 1633000,
+  "scenarios": [
+    {
+      "name": "Offer at 1.3M",
+      "price": 1300000,
+      "sde": 453000,
+      "dscr": 1.88,
+      "cashFlowAfterDebt": 212648.64,
+      "cashToClose": 210000,
+      "annualDebtService": 240351.36,
+      "multiple": 2.87,
+      "autoDecision": "go",
+      "effectiveDecision": "go",
+      "decisionNote": null
+    },
+    {
+      "name": "More seller note",
+      "price": 1450000,
+      "sde": 453000,
+      "dscr": 1.94,
+      "cashFlowAfterDebt": 219548.52,
+      "cashToClose": 225000,
+      "annualDebtService": 233451.48,
+      "multiple": 3.2,
+      "autoDecision": "go",
+      "effectiveDecision": "go",
+      "decisionNote": null
+    },
+    {
+      "name": "25-year loan (with real estate)",
+      "price": 1450000,
+      "sde": 453000,
+      "dscr": 2.13,
+      "cashFlowAfterDebt": 240232.08,
+      "cashToClose": 225000,
+      "annualDebtService": 212767.92,
+      "multiple": 3.2,
+      "autoDecision": "go",
+      "effectiveDecision": "go",
+      "decisionNote": null
+    }
+  ],
+  "notes": [
+    "SDE used = base earnings + the add-backs a lender would allow (yes in full, partial at half, no not at all).",
+    "The stated SDE differs from the adjusted SDE by more than 1%. Ask how the stated figure was built."
+  ],
+  "terms": {
+    "sbaPct": 0.8,
+    "sbaAnnualRate": 0.11,
+    "sbaYears": 10,
+    "sellerNotePct": 0.1,
+    "sellerAnnualRate": 0.05,
+    "sellerYears": 2,
+    "buyerEquityPct": 0.1,
+    "goThreshold": 1.5,
+    "workingCapitalMinor": 6000000,
+    "legalFeesMinor": 2000000
+  },
+  "model": {
+    "purchasePriceMinor": 145000000,
+    "sdeMinor": 45300000,
+    "sba": {
+      "principalMinor": 116000000,
+      "annualRate": 0.11,
+      "years": 10,
+      "monthlyPaymentMinor": 1597900,
+      "annualPaymentMinor": 19174800
+    },
+    "sellerNote": {
+      "principalMinor": 14500000,
+      "annualRate": 0.05,
+      "years": 2,
+      "monthlyPaymentMinor": 636135,
+      "annualPaymentMinor": 7633620
+    },
+    "buyerEquityMinor": 14500000,
+    "cashToCloseMinor": 22500000,
+    "annualDebtServiceMinor": 26808420,
+    "dscr": 1.6897676177857555,
+    "postDebtCashFlowMinor": 18491580,
+    "verdict": "go",
+    "multiple": 3.2008830022075054
+  }
+}

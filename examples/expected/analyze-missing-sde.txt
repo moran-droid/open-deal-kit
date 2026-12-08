@@ -1,0 +1,20 @@
+Sample Plumbing & Drain Co
+Verdict:  UNKNOWN — a number is missing; this is not a 'no'  (GO needs DSCR of 1.50x or more)
+
+Price:                $1,200,000 (asking)
+SDE:                  unknown
+Multiple:             unknown
+DSCR:                 unknown
+Annual debt service:  $221,863
+Cash flow after debt: unknown
+Cash to close:        $120,000
+
+Financing:
+  Bank / SBA loan   $960,000  (80%, 11%, 10 yrs)  $13,224/mo
+  Seller note       $120,000  (10%, 5%, 2 yrs)  $5,265/mo
+  Buyer equity      $120,000  (10%)
+
+Highest price these earnings support at 1.50x: unknown
+
+Notes:
+  - SDE is unknown, so DSCR was not computed. Unknown is not a 'no': get the number before deciding.

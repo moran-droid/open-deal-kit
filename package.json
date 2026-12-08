@@ -1,0 +1,63 @@
+{
+  "name": "open-deal-kit",
+  "version": "0.1.0",
+  "description": "Open-source deal analysis for buying a small business: score a listing against your buy box, check debt coverage (DSCR), draft an offer. Library, CLI and MCP server for AI agents.",
+  "license": "MIT",
+  "author": "Acquisitions.com (https://acquisitions.com)",
+  "homepage": "https://acquisitions.com",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "open-deal-kit": "dist/cli.js",
+    "open-deal-kit-mcp": "dist/mcp.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "examples": "npm run build && node scripts/make-examples.mjs"
+  },
+  "keywords": [
+    "business-acquisition",
+    "m-and-a",
+    "search-fund",
+    "sba-loan",
+    "dscr",
+    "deal-analysis",
+    "buy-box",
+    "mcp",
+    "claude-skill",
+    "ai-agents",
+    "smb-acquisition",
+    "etbA",
+    "entrepreneurship-through-acquisition",
+    "letter-of-intent"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.11"
+  }
+}

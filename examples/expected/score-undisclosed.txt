@@ -1,0 +1,15 @@
+Sample Plumbing & Drain Co
+Status:   NEEDS REVIEW — a key number is missing or odd; a person should look
+Score:    100 / 100
+Coverage: 61% of the buy box could be checked
+
+Why:
+  - Plumbing is a target sector
+  - Atlanta (GA) is within your FL/GA focus
+  - Revenue $2.4M is in range
+  - Asking price is available on request
+  - SDE is not disclosed
+
+Unknown (not counted as zero):
+  - asking_price: Asking price is available on request
+  - sde: SDE is not disclosed

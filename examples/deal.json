@@ -1,0 +1,24 @@
+{
+  "name": "Sample HVAC Co",
+  "sector": "HVAC services",
+  "location": "Tampa, Florida",
+  "state": "Florida",
+  "currency": "USD",
+  "askingPrice": 1450000,
+  "sde": 480000,
+  "baseEarnings": 300000,
+  "addBacks": [
+    { "item": "Owner's salary above a market-rate manager", "amount": 90000, "verdict": "yes" },
+    { "item": "Owner's vehicle and phone", "amount": 18000, "verdict": "yes" },
+    { "item": "One-time legal bill", "amount": 40000, "verdict": "partial" },
+    { "item": "Family member on payroll", "amount": 50000, "verdict": "partial" },
+    { "item": "Personal travel", "amount": 27000, "verdict": "no" }
+  ],
+  "terms": { "workingCapital": 60000, "legalFees": 20000 },
+  "scenarios": [
+    { "name": "Offer at 1.3M", "price": 1300000 },
+    { "name": "More seller note", "terms": { "sbaPct": 0.7, "sellerNotePct": 0.2, "sellerYears": 5 } },
+    { "name": "25-year loan (with real estate)", "terms": { "sbaYears": 25 } }
+  ],
+  "risks": ["owner_license", "key_person", "customer_concentration"]
+}

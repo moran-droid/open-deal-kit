@@ -1,0 +1,16 @@
+{
+  "title": "Sample HVAC Co",
+  "score": 100,
+  "coverage": 1,
+  "status": "qualified",
+  "reasons": [
+    "HVAC is a target sector",
+    "Tampa (FL) is within your FL/GA focus",
+    "Asking price $1.45M is in range",
+    "Revenue $3.1M is in range",
+    "SDE $480k is in range",
+    "Asking price is 3.0x SDE — a believable range"
+  ],
+  "unknowns": [],
+  "warnings": []
+}

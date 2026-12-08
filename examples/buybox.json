@@ -1,0 +1,11 @@
+{
+  "label": "Home services in the Southeast",
+  "countries": ["US"],
+  "states": ["FL", "GA"],
+  "sectors": ["hvac", "plumbing", "electrical"],
+  "excludedKeywords": ["franchise resale"],
+  "currency": "USD",
+  "price": { "min": 500000, "max": 2500000 },
+  "revenue": { "min": 1000000 },
+  "sde": { "min": 250000 }
+}

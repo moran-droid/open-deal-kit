@@ -1,0 +1,31 @@
+Sample HVAC Co
+Verdict:  GO  (GO needs DSCR of 1.50x or more)
+
+Price:                $1,450,000 (asking)
+SDE:                  $453,000 (adjusted)
+Multiple:             3.20x
+DSCR:                 1.69x
+Annual debt service:  $268,084
+Cash flow after debt: $184,916
+Cash to close:        $225,000
+
+Financing:
+  Bank / SBA loan   $1,160,000  (80%, 11%, 10 yrs)  $15,979/mo
+  Seller note       $145,000  (10%, 5%, 2 yrs)  $6,361/mo
+  Buyer equity      $145,000  (10%)
+
+Add-backs:
+  Base earnings $300,000 + allowed add-backs $153,000 = adjusted SDE $453,000
+  Seller's stated SDE: $480,000  (differs — ask why)
+  DSCR band: 1.52x conservative · 1.69x base · 1.86x optimistic
+
+Highest price these earnings support at 1.50x: about $1,633,000
+
+Scenarios:
+  Offer at 1.3M: price $1,300,000 · DSCR 1.88x · cash flow after debt $212,649 · cash to close $210,000 · GO
+  More seller note: price $1,450,000 · DSCR 1.94x · cash flow after debt $219,549 · cash to close $225,000 · GO
+  25-year loan (with real estate): price $1,450,000 · DSCR 2.13x · cash flow after debt $240,232 · cash to close $225,000 · GO
+
+Notes:
+  - SDE used = base earnings + the add-backs a lender would allow (yes in full, partial at half, no not at all).
+  - The stated SDE differs from the adjusted SDE by more than 1%. Ask how the stated figure was built.

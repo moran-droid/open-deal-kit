@@ -1,0 +1,867 @@
+{
+  "as_of": "2026-01-31T00:00:00.000Z",
+  "currency": "USD",
+  "window": {
+    "trailing_90": {
+      "from": "2025-11-02",
+      "to": "2026-01-31"
+    },
+    "all_time": {
+      "from": "2025-08-07",
+      "to": "2026-01-31"
+    }
+  },
+  "method": {
+    "source": "The listings you supplied. This is your sample, not the whole market.",
+    "window_field": "firstSeen (the day you first saw the listing). Listings with no date count in all_time only.",
+    "amounts": "Disclosed point amounts in USD only. Ranges, 'on request', blanks, zeros and other currencies are not counted as amounts.",
+    "min_asking": 1000,
+    "dedupe_rule": "A listing with the same normalised title, the same state and an asking price within 1% of one already counted is a cross-listing and is counted once (first seen wins).",
+    "trades": "A listing's title is matched against each trade's words in a fixed priority order, then the first 300 characters of its description; the first trade that matches wins, so one listing counts in at most one trade. Every trade is listed with its count; the statistics exist only from the minimum cell size.",
+    "sectors": "The first segment of each listing's category path, mapped to twelve plain sectors; unknown categories and listings with no category are 'Other / unclassified'.",
+    "multiples": "Asking price divided by the listing's stated SDE (seller's discretionary earnings) or gross revenue, each on the listings that disclose both.",
+    "sde_multiple_bounds": [
+      0.5,
+      15
+    ],
+    "revenue_multiple_bounds": [
+      0.1,
+      15
+    ],
+    "trimming": "Multiples outside the bounds are treated as data errors and left out; the count left out is `trimmed` on each cell.",
+    "statistic": "Medians and quartiles with linear interpolation (spreadsheet QUARTILE.INC). Never means: one very large listing would move them.",
+    "min_cell": 15,
+    "suppression": "Any cell with fewer than 15 listings is not published.",
+    "not_published": "Individual listings never appear in the output: aggregates only.",
+    "caveat": "These are ASKING prices and asking multiples, not what businesses sold for."
+  },
+  "n_listings_raw": 67,
+  "n_asking_data_errors": 1,
+  "n_other_currency": 0,
+  "n_listings": 66,
+  "n_cross_listings_removed": 1,
+  "n_without_date": 0,
+  "sources": [
+    {
+      "key": "sample-site-a",
+      "n": 45
+    },
+    {
+      "key": "sample-site-b",
+      "n": 21
+    }
+  ],
+  "windows": {
+    "trailing_90": {
+      "overall": {
+        "n": 37,
+        "n_with_asking": 35,
+        "asking": {
+          "n": 35,
+          "q1": 597500,
+          "median": 770000,
+          "q3": 990000
+        },
+        "sde_multiple": {
+          "n": 29,
+          "trimmed": 0,
+          "q1": 2.8,
+          "median": 3,
+          "q3": 3.2
+        },
+        "revenue_multiple": {
+          "n": 27,
+          "trimmed": 0,
+          "q1": 0.71,
+          "median": 0.8,
+          "q3": 0.91
+        },
+        "sde_disclosed_share": 0.8108
+      },
+      "by_sector": [
+        {
+          "key": "construction",
+          "label": "Construction",
+          "n": 20,
+          "n_with_asking": 19,
+          "asking": {
+            "n": 19,
+            "q1": 830000,
+            "median": 970000,
+            "q3": 1110000
+          },
+          "sde_multiple": {
+            "n": 15,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.2
+          },
+          "revenue_multiple": {
+            "n": 15,
+            "trimmed": 0,
+            "q1": 0.76,
+            "median": 0.8,
+            "q3": 0.91
+          },
+          "sde_disclosed_share": 0.8
+        },
+        {
+          "key": "home_services",
+          "label": "Home services",
+          "n": 17,
+          "n_with_asking": 16,
+          "asking": {
+            "n": 16,
+            "q1": 431250,
+            "median": 562500,
+            "q3": 693750
+          },
+          "sde_multiple": null,
+          "revenue_multiple": null,
+          "sde_disclosed_share": 0.8235
+        }
+      ],
+      "by_state": [
+        {
+          "key": "US-TX",
+          "label": "TX",
+          "n": 16,
+          "n_with_asking": 16,
+          "asking": {
+            "n": 16,
+            "q1": 431250,
+            "median": 562500,
+            "q3": 693750
+          },
+          "sde_multiple": null,
+          "revenue_multiple": null,
+          "sde_disclosed_share": 0.875
+        }
+      ],
+      "by_band": [
+        {
+          "key": "500k_1m",
+          "label": "500K – 1M",
+          "n": 20,
+          "n_with_asking": 20,
+          "asking": {
+            "n": 20,
+            "q1": 650000,
+            "median": 742500,
+            "q3": 831250
+          },
+          "sde_multiple": {
+            "n": 17,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.2
+          },
+          "revenue_multiple": {
+            "n": 15,
+            "trimmed": 0,
+            "q1": 0.71,
+            "median": 0.8,
+            "q3": 0.91
+          },
+          "sde_disclosed_share": 0.85
+        }
+      ],
+      "by_trade": [
+        {
+          "key": "landscaping",
+          "label": "Landscaping",
+          "n": 16,
+          "n_with_asking": 16,
+          "asking": {
+            "n": 16,
+            "q1": 431250,
+            "median": 562500,
+            "q3": 693750
+          },
+          "sde_multiple": null,
+          "revenue_multiple": null,
+          "sde_disclosed_share": 0.875
+        },
+        {
+          "key": "plumbing",
+          "label": "Plumbing",
+          "n": 13,
+          "suppressed": true
+        },
+        {
+          "key": "roofing",
+          "label": "Roofing",
+          "n": 6,
+          "suppressed": true
+        },
+        {
+          "key": "pest-control",
+          "label": "Pest control",
+          "n": 1,
+          "suppressed": true
+        },
+        {
+          "key": "accounting",
+          "label": "Accounting & CPA",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "agriculture",
+          "label": "Agriculture",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "auto-repair",
+          "label": "Auto repair",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "automation",
+          "label": "Automation & controls",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "data-center",
+          "label": "Data center",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "dock-marine",
+          "label": "Dock & marine",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "drilling-irrigation",
+          "label": "Drilling & irrigation",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "electrical",
+          "label": "Electrical",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "elevator",
+          "label": "Elevator",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "engineering",
+          "label": "Engineering firms",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "fence",
+          "label": "Fence",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "fire-life-safety",
+          "label": "Fire & life safety",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "fleet-towing",
+          "label": "Fleet & towing",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "garage-doors",
+          "label": "Garage doors",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "golf-turf",
+          "label": "Golf & turf",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "hvac",
+          "label": "HVAC",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "insurance",
+          "label": "Insurance agencies",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "low-voltage",
+          "label": "Low voltage",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "medical",
+          "label": "Medical practices",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "mep",
+          "label": "MEP contracting",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "msp",
+          "label": "MSP / IT services",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "paving",
+          "label": "Paving & asphalt",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "pet-services",
+          "label": "Pet services",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "pond",
+          "label": "Pond & water features",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "pool",
+          "label": "Pool",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "power",
+          "label": "Power & generators",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "property-management",
+          "label": "Property management",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "restoration",
+          "label": "Restoration",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "security",
+          "label": "Security",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "septic",
+          "label": "Septic",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "tree-service",
+          "label": "Tree service",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "waste",
+          "label": "Waste & recycling",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "water-treatment",
+          "label": "Water treatment",
+          "n": 0,
+          "suppressed": true
+        }
+      ]
+    },
+    "all_time": {
+      "overall": {
+        "n": 66,
+        "n_with_asking": 64,
+        "asking": {
+          "n": 64,
+          "q1": 637500,
+          "median": 837500,
+          "q3": 1132500
+        },
+        "sde_multiple": {
+          "n": 54,
+          "trimmed": 0,
+          "q1": 2.8,
+          "median": 3,
+          "q3": 3.2
+        },
+        "revenue_multiple": {
+          "n": 49,
+          "trimmed": 0,
+          "q1": 0.71,
+          "median": 0.8,
+          "q3": 0.91
+        },
+        "sde_disclosed_share": 0.8333
+      },
+      "by_sector": [
+        {
+          "key": "construction",
+          "label": "Construction",
+          "n": 49,
+          "n_with_asking": 48,
+          "asking": {
+            "n": 48,
+            "q1": 761250,
+            "median": 987500,
+            "q3": 1241250
+          },
+          "sde_multiple": {
+            "n": 40,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.2
+          },
+          "revenue_multiple": {
+            "n": 37,
+            "trimmed": 0,
+            "q1": 0.71,
+            "median": 0.8,
+            "q3": 0.91
+          },
+          "sde_disclosed_share": 0.8367
+        },
+        {
+          "key": "home_services",
+          "label": "Home services",
+          "n": 17,
+          "n_with_asking": 16,
+          "asking": {
+            "n": 16,
+            "q1": 431250,
+            "median": 562500,
+            "q3": 693750
+          },
+          "sde_multiple": null,
+          "revenue_multiple": null,
+          "sde_disclosed_share": 0.8235
+        }
+      ],
+      "by_state": [
+        {
+          "key": "US-FL",
+          "label": "FL",
+          "n": 31,
+          "n_with_asking": 30,
+          "asking": {
+            "n": 30,
+            "q1": 903750,
+            "median": 1162500,
+            "q3": 1398750
+          },
+          "sde_multiple": {
+            "n": 25,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.2
+          },
+          "revenue_multiple": {
+            "n": 23,
+            "trimmed": 0,
+            "q1": 0.71,
+            "median": 0.8,
+            "q3": 0.91
+          },
+          "sde_disclosed_share": 0.8387
+        },
+        {
+          "key": "US-GA",
+          "label": "GA",
+          "n": 19,
+          "n_with_asking": 18,
+          "asking": {
+            "n": 18,
+            "q1": 620000,
+            "median": 790000,
+            "q3": 960000
+          },
+          "sde_multiple": {
+            "n": 15,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.2
+          },
+          "revenue_multiple": null,
+          "sde_disclosed_share": 0.7895
+        },
+        {
+          "key": "US-TX",
+          "label": "TX",
+          "n": 16,
+          "n_with_asking": 16,
+          "asking": {
+            "n": 16,
+            "q1": 431250,
+            "median": 562500,
+            "q3": 693750
+          },
+          "sde_multiple": null,
+          "revenue_multiple": null,
+          "sde_disclosed_share": 0.875
+        }
+      ],
+      "by_band": [
+        {
+          "key": "500k_1m",
+          "label": "500K – 1M",
+          "n": 32,
+          "n_with_asking": 32,
+          "asking": {
+            "n": 32,
+            "q1": 637500,
+            "median": 732500,
+            "q3": 831250
+          },
+          "sde_multiple": {
+            "n": 28,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.2
+          },
+          "revenue_multiple": {
+            "n": 24,
+            "trimmed": 0,
+            "q1": 0.71,
+            "median": 0.8,
+            "q3": 0.91
+          },
+          "sde_disclosed_share": 0.875
+        },
+        {
+          "key": "1m_2m",
+          "label": "1M – 2M",
+          "n": 24,
+          "n_with_asking": 24,
+          "asking": {
+            "n": 24,
+            "q1": 1093750,
+            "median": 1252500,
+            "q3": 1466250
+          },
+          "sde_multiple": {
+            "n": 19,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.3
+          },
+          "revenue_multiple": {
+            "n": 18,
+            "trimmed": 0,
+            "q1": 0.71,
+            "median": 0.8,
+            "q3": 0.88
+          },
+          "sde_disclosed_share": 0.7917
+        }
+      ],
+      "by_trade": [
+        {
+          "key": "hvac",
+          "label": "HVAC",
+          "n": 24,
+          "n_with_asking": 24,
+          "asking": {
+            "n": 24,
+            "q1": 858750,
+            "median": 1117500,
+            "q3": 1376250
+          },
+          "sde_multiple": {
+            "n": 20,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.2
+          },
+          "revenue_multiple": {
+            "n": 18,
+            "trimmed": 0,
+            "q1": 0.71,
+            "median": 0.8,
+            "q3": 0.91
+          },
+          "sde_disclosed_share": 0.8333
+        },
+        {
+          "key": "plumbing",
+          "label": "Plumbing",
+          "n": 18,
+          "n_with_asking": 18,
+          "asking": {
+            "n": 18,
+            "q1": 620000,
+            "median": 790000,
+            "q3": 960000
+          },
+          "sde_multiple": {
+            "n": 15,
+            "trimmed": 0,
+            "q1": 2.8,
+            "median": 3,
+            "q3": 3.2
+          },
+          "revenue_multiple": null,
+          "sde_disclosed_share": 0.8333
+        },
+        {
+          "key": "landscaping",
+          "label": "Landscaping",
+          "n": 16,
+          "n_with_asking": 16,
+          "asking": {
+            "n": 16,
+            "q1": 431250,
+            "median": 562500,
+            "q3": 693750
+          },
+          "sde_multiple": null,
+          "revenue_multiple": null,
+          "sde_disclosed_share": 0.875
+        },
+        {
+          "key": "roofing",
+          "label": "Roofing",
+          "n": 6,
+          "suppressed": true
+        },
+        {
+          "key": "pest-control",
+          "label": "Pest control",
+          "n": 1,
+          "suppressed": true
+        },
+        {
+          "key": "accounting",
+          "label": "Accounting & CPA",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "agriculture",
+          "label": "Agriculture",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "auto-repair",
+          "label": "Auto repair",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "automation",
+          "label": "Automation & controls",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "data-center",
+          "label": "Data center",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "dock-marine",
+          "label": "Dock & marine",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "drilling-irrigation",
+          "label": "Drilling & irrigation",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "electrical",
+          "label": "Electrical",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "elevator",
+          "label": "Elevator",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "engineering",
+          "label": "Engineering firms",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "fence",
+          "label": "Fence",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "fire-life-safety",
+          "label": "Fire & life safety",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "fleet-towing",
+          "label": "Fleet & towing",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "garage-doors",
+          "label": "Garage doors",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "golf-turf",
+          "label": "Golf & turf",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "insurance",
+          "label": "Insurance agencies",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "low-voltage",
+          "label": "Low voltage",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "medical",
+          "label": "Medical practices",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "mep",
+          "label": "MEP contracting",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "msp",
+          "label": "MSP / IT services",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "paving",
+          "label": "Paving & asphalt",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "pet-services",
+          "label": "Pet services",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "pond",
+          "label": "Pond & water features",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "pool",
+          "label": "Pool",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "power",
+          "label": "Power & generators",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "property-management",
+          "label": "Property management",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "restoration",
+          "label": "Restoration",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "security",
+          "label": "Security",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "septic",
+          "label": "Septic",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "tree-service",
+          "label": "Tree service",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "waste",
+          "label": "Waste & recycling",
+          "n": 0,
+          "suppressed": true
+        },
+        {
+          "key": "water-treatment",
+          "label": "Water treatment",
+          "n": 0,
+          "suppressed": true
+        }
+      ]
+    }
+  }
+}

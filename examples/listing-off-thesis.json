@@ -1,0 +1,12 @@
+{
+  "title": "Sample Coffee Roasters",
+  "description": "Invented example. A specialty coffee roaster with two cafes and a wholesale route.",
+  "category": "Food & Beverage > Coffee Shops",
+  "country": "US",
+  "state": "FL",
+  "city": "Orlando",
+  "currency": "USD",
+  "askingPrice": 900000,
+  "revenue": 1800000,
+  "sde": 310000
+}

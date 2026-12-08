@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Sample HVAC Co",
+    "description": "Invented example. A residential and light-commercial HVAC service company with 14 technicians, a maintenance-plan base of 2,100 homes and a manager who runs daily operations.",
+    "category": "Building & Construction > Heating & Air Conditioning (HVAC)",
+    "country": "US",
+    "state": "FL",
+    "city": "Tampa",
+    "currency": "USD",
+    "askingPrice": 1450000,
+    "revenue": 3100000,
+    "sde": 480000
+  },
+  {
+    "title": "Sample Plumbing & Drain Co",
+    "description": "Invented example. A plumbing and drain-cleaning company with 9 trucks. Financials are shared after an NDA.",
+    "category": "Building & Construction > Plumbing",
+    "country": "US",
+    "state": "GA",
+    "city": "Atlanta",
+    "currency": "USD",
+    "askingPrice": "on request",
+    "revenue": 2400000,
+    "sde": null
+  },
+  {
+    "title": "Sample Coffee Roasters",
+    "description": "Invented example. A specialty coffee roaster with two cafes and a wholesale route.",
+    "category": "Food & Beverage > Coffee Shops",
+    "country": "US",
+    "state": "FL",
+    "city": "Orlando",
+    "currency": "USD",
+    "askingPrice": 900000,
+    "revenue": 1800000,
+    "sde": 310000
+  }
+]
